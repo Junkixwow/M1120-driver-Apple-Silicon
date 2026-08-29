@@ -1,0 +1,13 @@
+# Compiled binaries -- built from source per README.md, not tracked
+*.o
+foo2zjs_src/foo2xqx
+xqx_usb_send
+printer_app/m1120-printer-app
+
+# macOS cruft
+.DS_Store
+
+# Temp/log files from testing
+/tmp/
+*.log
+*.err

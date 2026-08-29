@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>org.m1120printerapp.server</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/local/bin/m1120-printer-app</string>
+        <string>server</string>
+    </array>
+
+    <!-- Starts automatically at login and restarts if it crashes. -->
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- Logs, for debugging if the printer doesn't show up or jobs fail. -->
+    <key>StandardOutPath</key>
+    <string>/tmp/m1120-printer-app.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/m1120-printer-app.err</string>
+</dict>
+</plist>
